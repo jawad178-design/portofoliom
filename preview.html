@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Preview - معاينة الموقع</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .preview-btn {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin: 10px;
+            transition: transform 0.3s ease;
+        }
+        .preview-btn:hover {
+            transform: translateY(-3px);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .steps {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        .step {
+            margin: 15px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        .step::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: white;
+            color: #667eea;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 12px;
+        }
+        .warning {
+            background: rgba(255, 193, 7, 0.2);
+            border: 2px solid #ffc107;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎉 تم إنشاء موقعك الشخصي بنجاح!</h1>
+            <p>موقع شخصي احترافي وحديث جاهز للاستخدام</p>
+            
+            <a href="index.html" class="preview-btn">
+                👀 معاينة الموقع
+            </a>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>🎨 تصميم حديث</h3>
+                <p>تصميم عصري ومتجاوب مع جميع الأجهزة</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ أداء سريع</h3>
+                <p>محسن للسرعة ومحركات البحث</p>
+            </div>
+            <div class="feature">
+                <h3>📱 متجاوب</h3>
+                <p>يعمل بكفاءة على الهاتف والحاسوب</p>
+            </div>
+            <div class="feature">
+                <h3>🌟 تفاعلي</h3>
+                <p>رسوم متحركة وتأثيرات بصرية جذابة</p>
+            </div>
+        </div>
+
+        <div class="steps">
+            <h2>خطوات ما بعد الإنشاء:</h2>
+            
+            <div class="step">
+                <strong>افتح ملف index.html</strong> واستبدل المعلومات الشخصية (الاسم، البريد الإلكتروني، رقم الهاتف)
+            </div>
+            
+            <div class="step">
+                <strong>أضف صورتك الشخصية</strong> في مجلد images باسم hero-avatar.jpg
+            </div>
+            
+            <div class="step">
+                <strong>أضف صور مشاريعك</strong> في مجلد images (project-1.jpg إلى project-4.jpg)
+            </div>
+            
+            <div class="step">
+                <strong>عدل قسم الخدمات</strong> ليعكس خدماتك الفعلية
+            </div>
+            
+            <div class="step">
+                <strong>أضف أعمالك</strong> في قسم Portfolio مع الروابط الصحيحة
+            </div>
+            
+            <div class="step">
+                <strong>اقرأ ملف README.md</strong> للحصول على دليل التخصيص الكامل
+            </div>
+        </div>
+
+        <div class="warning">
+            <h3>⚠️ تنبيه مهم:</h3>
+            <p>لا تنس تعديل جميع المعلومات الشخصية والروابط قبل نشر الموقع. الموقع حالياً يحتوي على بيانات تجريبية.</p>
+        </div>
+
+        <div class="steps">
+            <h2>الملفات المُنشأة:</h2>
+            
+            <div class="step">
+                <strong>index.html</strong> - الصفحة الرئيسية
+            </div>
+            
+            <div class="step">
+                <strong>css/style.css</strong> - ملف التنسيقات
+            </div>
+            
+            <div class="step">
+                <strong>js/script.js</strong> - الملف التفاعلي
+            </div>
+            
+            <div class="step">
+                <strong>images/</strong> - مجلد الصور (فارغ - أضف صورك)
+            </div>
+            
+            <div class="step">
+                <strong>README.md</strong> - دليل التخصيص والاستخدام
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <p>🚀 موقعك جاهز للانطلاق!</p>
+            <a href="README.md" class="preview-btn">📖 دليل التخصيص</a>
+        </div>
+    </div>
+</body>
+</html>

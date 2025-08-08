@@ -1,0 +1,163 @@
+{
+  "personalInfo": {
+    "name": "اسمك هنا",
+    "title": "مطور محترف",
+    "description": "أبدع في تطوير المواقع والتطبيقات الرقمية بأحدث التقنيات والمعايير العالمية",
+    "email": "your-email@example.com",
+    "phone": "+966 50 123 4567",
+    "location": "الرياض، المملكة العربية السعودية",
+    "profileImage": "images/hero-avatar.jpg"
+  },
+  
+  "typedTexts": [
+    "مطور محترف",
+    "مصمم مبدع", 
+    "خبير تقني",
+    "مطور تطبيقات",
+    "مطور مواقع"
+  ],
+  
+  "stats": {
+    "projects": 50,
+    "experience": 5,
+    "clients": 100
+  },
+  
+  "skills": [
+    {
+      "name": "JavaScript / React",
+      "percentage": 95
+    },
+    {
+      "name": "Python / Django",
+      "percentage": 90
+    },
+    {
+      "name": "UI/UX Design",
+      "percentage": 85
+    },
+    {
+      "name": "Mobile Development",
+      "percentage": 80
+    }
+  ],
+  
+  "services": [
+    {
+      "icon": "fas fa-code",
+      "title": "تطوير المواقع",
+      "description": "تطوير مواقع ويب حديثة وسريعة باستخدام أحدث التقنيات مثل React و Vue.js",
+      "features": ["مواقع متجاوبة", "أداء سريع", "تحسين محركات البحث"]
+    },
+    {
+      "icon": "fas fa-mobile-alt",
+      "title": "تطوير التطبيقات",
+      "description": "إنشاء تطبيقات جوال متقدمة لأنظمة iOS و Android",
+      "features": ["تطبيقات أصلية", "تطبيقات هجينة", "واجهات مستخدم جذابة"]
+    },
+    {
+      "icon": "fas fa-paint-brush",
+      "title": "تصميم UI/UX",
+      "description": "تصميم واجهات مستخدم حديثة وتجربة مستخدم متميزة",
+      "features": ["تصميم متجاوب", "نماذج أولية", "اختبار قابلية الاستخدام"]
+    },
+    {
+      "icon": "fas fa-server",
+      "title": "Backend Development",
+      "description": "تطوير خوادم قوية وآمنة باستخدام Node.js و Python",
+      "features": ["APIs متطورة", "قواعد بيانات محسنة", "حماية متقدمة"]
+    }
+  ],
+  
+  "projects": [
+    {
+      "title": "موقع تجارة إلكترونية",
+      "description": "متجر إلكتروني متكامل بنظام إدارة المنتجات والمبيعات",
+      "category": "web",
+      "image": "images/project-1.jpg",
+      "demoLink": "#",
+      "codeLink": "#"
+    },
+    {
+      "title": "تطبيق توصيل طعام",
+      "description": "تطبيق جوال لطلب وتوصيل الطعام مع نظام تتبع الطلبات",
+      "category": "mobile",
+      "image": "images/project-2.jpg",
+      "demoLink": "#",
+      "codeLink": "#"
+    },
+    {
+      "title": "نظام إدارة المشاريع",
+      "description": "منصة ويب لإدارة المشاريع والفرق مع إمكانيات متقدمة",
+      "category": "web",
+      "image": "images/project-3.jpg",
+      "demoLink": "#",
+      "codeLink": "#"
+    },
+    {
+      "title": "هوية بصرية متكاملة",
+      "description": "تصميم هوية بصرية شاملة لشركة تقنية ناشئة",
+      "category": "design",
+      "image": "images/project-4.jpg",
+      "demoLink": "#",
+      "codeLink": "#"
+    }
+  ],
+  
+  "testimonials": [
+    {
+      "name": "أحمد محمد",
+      "position": "مدير شركة التقنية المتقدمة",
+      "image": "images/client-1.jpg",
+      "text": "عمل احترافي ومتميز، تم تسليم المشروع في الوقت المحدد مع جودة فائقة. أنصح بالتعامل معه بشدة."
+    },
+    {
+      "name": "سارة أحمد",
+      "position": "مؤسسة متجر الكتروني",
+      "image": "images/client-2.jpg",
+      "text": "تجربة رائعة في التعامل، فهم متطلبات المشروع بسرعة وقدم حلول مبتكرة تفوق التوقعات."
+    },
+    {
+      "name": "خالد عبدالله",
+      "position": "رئيس قسم التطوير",
+      "image": "images/client-3.jpg",
+      "text": "مطور موهوب ومحترف، ساعدنا في تطوير تطبيق جوال متميز حقق نجاحاً كبيراً في السوق."
+    }
+  ],
+  
+  "socialLinks": [
+    {
+      "platform": "linkedin",
+      "icon": "fab fa-linkedin",
+      "url": "https://linkedin.com/in/yourprofile"
+    },
+    {
+      "platform": "github",
+      "icon": "fab fa-github",
+      "url": "https://github.com/yourusername"
+    },
+    {
+      "platform": "twitter",
+      "icon": "fab fa-twitter",
+      "url": "https://twitter.com/yourusername"
+    },
+    {
+      "platform": "behance",
+      "icon": "fab fa-behance",
+      "url": "https://behance.net/yourprofile"
+    }
+  ],
+  
+  "colors": {
+    "primary": "#667eea",
+    "secondary": "#764ba2",
+    "accent": "#f093fb"
+  },
+  
+  "seo": {
+    "title": "اسمك هنا - مطور ومصمم محترف",
+    "description": "مطور ومصمم محترف متخصص في تطوير المواقع والتطبيقات",
+    "keywords": "مطور, مصمم, مواقع, تطبيقات, برمجة",
+    "author": "اسمك هنا"
+  }
+}
